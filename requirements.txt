@@ -13,3 +13,9 @@ strands-agents-tools[mem0_memory]
 streamlit
 tqdm
 uv
+# Additional dependencies for transport planning
+requests
+python-dateutil
+geopy
+folium
+plotly
